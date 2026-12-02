@@ -1,0 +1,82 @@
+TECHBIZ SECURITY
+WEEK 3 - TASK 9
+SERVICE ENUMERATION REPORT
+
+Target: 192.168.1.129
+Target: Metasploitable 2
+Attacker: Kali Linux
+Testing scope: Authorized local virtual lab
+
+1. SERVICE DISCOVERY
+
+FTP (21/tcp): vsftpd 2.3.4
+SSH (22/tcp): OpenSSH 4.7p1 Debian 8ubuntu1
+SMB (139/tcp): Samba 3.X - 4.X
+SMB (445/tcp): Samba 3.X - 4.X
+
+2. SMB SERVER INFORMATION
+
+Hostname: METASPLOITABLE
+Workgroup: WORKGROUP
+Samba version: 3.0.20-Debian
+Anonymous sessions: Allowed
+
+3. USER ENUMERATION
+
+enum4linux identified 34 accounts.
+
+Examples:
+root
+msfadmin
+user
+postgres
+mysql
+www-data
+ftp
+tomcat55
+sshd
+backup
+
+4. SHARE ENUMERATION
+
+Discovered shares:
+print$
+tmp
+opt
+IPC$
+ADMIN$
+
+Anonymous access:
+tmp - Mapping allowed, directory listing allowed
+print$ - Denied
+opt - Denied
+ADMIN$ - Denied
+
+5. PASSWORD POLICY
+
+Password complexity: Disabled
+Minimum password length: Conflicting/incomplete
+Lockout threshold: None reported
+
+6. SECURITY OBSERVATIONS
+
+- Anonymous SMB session establishment.
+- User account enumeration.
+- Anonymous access to the tmp share.
+- Outdated Samba version.
+- Weak password policy configuration.
+
+7. CONCLUSION
+
+The enumeration exercise demonstrated how exposed
+network services can disclose server versions, user
+accounts, shared resources, and password policy
+information.
+
+The findings highlight the importance of restricting
+anonymous SMB access, enforcing strong password
+policies, limiting share permissions, and maintaining
+supported service versions.
+
+All activities were conducted in an authorized
+Metasploitable 2 virtual laboratory.
