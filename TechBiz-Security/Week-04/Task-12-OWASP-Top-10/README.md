@@ -34,31 +34,31 @@ The objective was to explore how weaknesses in web applications can affect confi
 
 Explored how improperly handled user input can interfere with SQL queries and potentially expose database information.
 
-![SQL Injection](<01-sql-injection.png.png>)
+![SQL Injection](<screenshots/01-sql-injection.png.png>)
 
 ### 2. Blind SQL Injection
 
 Studied Blind SQL Injection, where database behavior can reveal information even when query results are not directly displayed.
 
-![Blind SQL Injection](<02-blind-sql-injection.png>)
+![Blind SQL Injection](<screenshots/02-blind-sql-injection.png>)
 
 ### 3. Reflected Cross-Site Scripting (XSS)
 
 Investigated reflected XSS and how untrusted input returned in a web response can create opportunities for client-side script execution.
 
-![Reflected XSS](<03-reflected-xss.png>)
+![Reflected XSS](<screenshots/03-reflected-xss.png>)
 
 ### 4. Stored Cross-Site Scripting (XSS)
 
 Explored stored XSS, where malicious input may persist within an application and affect users who subsequently access the affected content.
 
-![Stored XSS](<04-stored-xss.png>)
+![Stored XSS](<screenshots/04-stored-xss.png>)
 
 ### 5. Command Injection
 
 Studied how unsafe handling of operating-system commands can expose the underlying server to unauthorized command execution.
 
-![Command Injection](<05-command-injection.png>)
+![Command Injection](<screenshots/05-command-injection.png>)
 
 ## TryHackMe Learning Evidence
 
@@ -66,15 +66,15 @@ The following screenshots document the associated learning activities.
 
 ### Room 1
 
-![TryHackMe Room 1](<room1.png>)
+![TryHackMe Room 1](<screenshots/room1.png>)
 
 ### Room 2
 
-![TryHackMe Room 2](<room2.png>)
+![TryHackMe Room 2](<screenshots/room2.png>)
 
 ### Room 3
 
-![TryHackMe Room 3](<room 3.png>)
+![TryHackMe Room 3](<screenshots/room 3.png>)
 
 ## OWASP Top 10 (2021) - Security Reference
 
@@ -122,3 +122,4 @@ It reinforced the importance of secure input handling, output encoding, access c
 **Task:** 12  
 **Domain:** Web Application Security  
 **Framework:** OWASP Top 10 (2021)
+

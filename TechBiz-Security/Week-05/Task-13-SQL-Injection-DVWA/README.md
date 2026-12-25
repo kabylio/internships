@@ -88,19 +88,19 @@ All testing was restricted to the authorized DVWA laboratory.
 
 ### SQL Injection
 
-![SQL Injection Practical Evidence](<01-sql-injection.png.png>)
+![SQL Injection Practical Evidence](<screenshots/01-sql-injection.png.png>)
 
 ### Blind SQL Injection
 
-![Blind SQL Injection Practical Evidence](<02-blind-sql-injection.png>)
+![Blind SQL Injection Practical Evidence](<screenshots/02-blind-sql-injection.png>)
 
 ### Additional Lab Evidence - 1
 
-![Lab Evidence 1](<cap1.png>)
+![Lab Evidence 1](<screenshots/cap1.png>)
 
 ### Additional Lab Evidence - 2
 
-![Lab Evidence 2](<cap2.png>)
+![Lab Evidence 2](<screenshots/cap2.png>)
 
 ## Security Impact
 
@@ -154,3 +154,4 @@ It strengthened practical understanding of SQL Injection techniques and highligh
 **Task:** 13  
 **Domain:** Web Application Penetration Testing  
 **Application:** Damn Vulnerable Web Application (DVWA)
+

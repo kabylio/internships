@@ -57,7 +57,7 @@ The browser-side JavaScript alert demonstrated that the application reflected us
 
 **Practical Evidence:**
 
-![Reflected XSS Testing](<03-reflected-xss.png>)
+![Reflected XSS Testing](<screenshots/03-reflected-xss.png>)
 
 ### 2. Stored Cross-Site Scripting
 
@@ -69,7 +69,7 @@ The test involved submitting a harmless JavaScript proof-of-execution payload th
 
 **Practical Evidence:**
 
-![Stored XSS Testing](<04-stored-xss.png>)
+![Stored XSS Testing](<screenshots/04-stored-xss.png>)
 
 ## Reflected XSS vs Stored XSS
 
@@ -117,7 +117,7 @@ Use appropriate `HttpOnly`, `Secure`, and `SameSite` cookie attributes to streng
 
 The associated TryHackMe XSS room was included as part of the task's learning requirements.
 
-![TryHackMe XSS Completion Evidence](<room.png>)
+![TryHackMe XSS Completion Evidence](<screenshots/room.png>)
 
 Room: [TryHackMe - XSS](https://tryhackme.com/room/axss)
 
@@ -130,9 +130,9 @@ The exercises demonstrated the difference between reflected and persistent XSS a
 ## Deliverables
 
 - **Technical Report:** [Download XSS DVWA Report](XSS_DVWA_Report.pdf)
-- **Reflected XSS:** `03-reflected-xss.png`
-- **Stored XSS:** `04-stored-xss.png`
-- **TryHackMe Evidence:** `room.png`
+- **Reflected XSS:** `screenshots/03-reflected-xss.png`
+- **Stored XSS:** `screenshots/04-stored-xss.png`
+- **TryHackMe Evidence:** `screenshots/room.png`
 
 ---
 
@@ -141,3 +141,4 @@ The exercises demonstrated the difference between reflected and persistent XSS a
 **Task:** 14 - Cross-Site Scripting  
 **Domain:** Web Application Security  
 **Lab:** Damn Vulnerable Web Application (DVWA)
+
