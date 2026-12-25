@@ -66,3 +66,38 @@ This practical task demonstrated password-hashing concepts, dictionary-based pas
 **Internship:** TechBiz Security  
 **Week:** 6  
 **Task:** 17 — Password Cracking (Hashes)
+
+## Screenshots
+
+### 1. John the Ripper and Hashcat Installation
+![Tools installed](screenshots/01-john-hashcat-installed.png)
+
+### 2. MD5 Hash Creation
+![MD5 hash created](screenshots/02-md5-hash-created.png)
+
+### 3. RockYou Wordlist
+![RockYou wordlist](screenshots/03-rockyou-wordlist.png)
+
+### 4. John — MD5 Dictionary Attack
+![John MD5 cracking](screenshots/04-john-md5-cracking.png)
+
+### 5. Recovered Password
+![John cracked password](screenshots/05-john-cracked-password.png)
+
+### 6. MD5 Verification
+![MD5 verification](screenshots/06-md5-verification.png)
+
+### 7. SHA-1 Password Cracking
+![SHA1 cracked password](screenshots/09-sha1-cracked-password.png)
+
+### 8. bcrypt Hash Generation
+![bcrypt hash created](screenshots/10-bcrypt-hash-created.png)
+
+### 9. bcrypt Password Verification
+![bcrypt verification](screenshots/11-bcrypt-password-verification.png)
+
+### 10. Hashcat MD5 Attack
+![Hashcat attempt](screenshots/12-hashcat-md5-attack.png)
+
+### 11. TryHackMe — Crack the Hash
+![TryHackMe room evidence](screenshots/16-thm-room-completed.png)
